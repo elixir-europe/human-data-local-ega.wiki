@@ -1,1 +1,3 @@
-Welcome to the human-data-local-ega wiki!
+Welcome to the Local EGA Demo Project Wiki!
+
+
